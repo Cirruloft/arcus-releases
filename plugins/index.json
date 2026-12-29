@@ -1,4 +1,11 @@
 {
   "format": 1,
-  "plugins": []
+  "plugins": [
+    {
+      "id": "stashdb",
+      "manifest": "name = \"StashDB\"\nversion = \"1.0.0\"\ndescription = \"Finds scenes, performers and studios on StashDB and other stash-box servers.\"\nauthor = \"Arcus\"\napi = 2\n\n[[settings]]\nkey = \"servers\"\nname = \"Servers\"\ndescription = \"Your API key is on your account page there.\"\ntype = \"list\"\n\n[[settings.fields]]\nkey = \"name\"\nname = \"Name\"\ntype = \"text\"\ndefault = \"StashDB\"\n\n[[settings.fields]]\nkey = \"address\"\nname = \"Address\"\ntype = \"address\"\ndefault = \"https://stashdb.org/graphql\"\n\n[[settings.fields]]\nkey = \"key\"\nname = \"API key\"\ntype = \"secret\"\n\n[sources]\nlist = \"servers\"\n\n[sources.answers]\nscenes_by_fingerprints = \"scenes_by_fingerprints\"\nsearch_scenes = \"search_scenes\"\nscenes_of = \"scenes_of\"\nsearch_performers = \"search_performers\"\nperformer_by_id = \"performer\"\nsearch_studios = \"search_studios\"\ncheck = \"check\"\n\n[translations.de]\n\"Finds scenes, performers and studios on StashDB and other stash-box servers.\" = \"Findet Szenen, Darsteller und Studios auf StashDB und anderen Stash-Box-Servern.\"\n\"Servers\" = \"Server\"\n\"Your API key is on your account page there.\" = \"Deinen API-Schlüssel findest du dort auf deiner Account-Seite.\"\n\"Address\" = \"Adresse\"\n\"API key\" = \"API-Schlüssel\"\n",
+      "script": "stashdb-e62f1d663fae.luau",
+      "sha256": "e62f1d663fae3de78bc6795be4b6a4a9451e276495f4ac2a74e9858ad5322463"
+    }
+  ]
 }
